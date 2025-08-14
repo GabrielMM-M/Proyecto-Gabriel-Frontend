@@ -1,0 +1,1 @@
+import{_ as o,c as r,r as t,o as n}from"./index-TcS3MR5v.js";const c={};function s(_,a){const e=t("RouterView");return n(),r(e,{ENDPOINT_API:"interpretes"})}const i=o(c,[["render",s]]);export{i as default};
